@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Atheneum LMS - Subjects</title>
+    <link rel="stylesheet" href="subject.css" />
+  </head>
+  <body>
+    <div class="layout">
+      <aside class="sidebar">
+        <div class="brand">ATHENEUM</div>
+
+        <section class="profile">
+          <div class="avatar">U</div>
+          <div>
+            <p><strong>Hi User!</strong></p>
+            <small>Academic Excellence</small>
+          </div>
+        </section>
+
+        <nav aria-label="Primary navigation">
+          <ul class="nav-list" id="nav-list">
+            <li><button class="nav-btn" id="dashboard-nav-btn" type="button">Dashboard</button></li>
+            <li><button class="nav-btn" id="pyq-nav-btn" type="button">PYQ</button></li>
+            <li><button class="nav-btn" id="flashcard-nav-btn" type="button">Flash card</button></li>
+            <li><button class="nav-btn active" id="subject-nav-btn" type="button">Subject</button></li>
+            <li><button class="nav-btn" id="quiz-nav-btn" type="button">Quiz</button></li>
+            <li><button class="nav-btn" id="chatbot-nav-btn" type="button">Chatbot</button></li>
+            <li><button class="nav-btn" id="feedback-nav-btn" type="button">Feedback</button></li>
+          </ul>
+        </nav>
+
+        <button class="switch-account" type="button">Switch account</button>
+      </aside>
+
+      <main class="main">
+        <header class="topbar">
+          <p class="topbar-title">AtheneumLMS</p>
+          <div class="top-actions">
+            <label class="search" for="search-input">
+              <span aria-hidden="true">&#128269;</span>
+              <input id="search-input" type="text" placeholder="Search resources..." />
+            </label>
+            <button class="icon-btn" aria-label="Notifications" type="button">&#128276;</button>
+            <button class="icon-btn" aria-label="Settings" type="button">&#9881;</button>
+            <button class="icon-btn" aria-label="Profile" type="button">&#128100;</button>
+          </div>
+        </header>
+
+        <section class="page-head">
+          <h1>Subjects</h1>
+          <p>Explore your subjects and continue your learning journey.</p>
+        </section>
+
+        <section class="panel">
+          <h2 class="panel-title">Resume Learning</h2>
+          <article class="resume-card">
+            <div class="subject-illustration" aria-hidden="true">&#129514;</div>
+            <div>
+              <h3>Chemistry (Unit 4: Kinetics)</h3>
+              <p>Last Activity: Video Lecture: First Order Reactions</p>
+              <div class="progress-row">
+                <div class="track" aria-label="Course progress">
+                  <div class="fill"></div>
+                </div>
+                <span>72% done</span>
+              </div>
+              <p><small>Last Activity: 1 hour ago</small></p>
+            </div>
+            <button class="resume-btn" id="resume-btn" type="button">Resume Session &#10148;</button>
+          </article>
+
+          <h3 class="quick-title">Quick Access</h3>
+          <ul class="quick-list">
+            <li class="quick-item">
+              <span class="quick-icon">&#9883;</span>
+              <small>Physics</small>
+            </li>
+            <li class="quick-item">
+              <span class="quick-icon">&#177;</span>
+              <small>Maths</small>
+            </li>
+            <li class="quick-item">
+              <span class="quick-icon">&#129516;</span>
+              <small>Biology</small>
+            </li>
+          </ul>
+        </section>
+
+        <section class="subject-section">
+          <div class="subject-head">
+            <h2>All Subjects (6)</h2>
+            <button class="text-link" type="button">View All</button>
+          </div>
+          <div class="subject-grid" id="subject-grid">
+            <article class="subject-card" data-name="physics">
+              <div class="subject-art">&#129527;</div>
+              <div>
+                <h3>Physics</h3>
+                <p>75% Completed</p>
+                <small>12 Modules</small>
+              </div>
+            </article>
+
+            <article class="subject-card" data-name="mathematics">
+              <div class="subject-art">&#10133;</div>
+              <div>
+                <h3>Mathematics</h3>
+                <p>75% Completed</p>
+                <small>13 Modules</small>
+              </div>
+            </article>
+
+            <article class="subject-card" data-name="biology">
+              <div class="subject-art">&#129516;</div>
+              <div>
+                <h3>Biology</h3>
+                <p>75% Completed</p>
+                <small>23 Modules</small>
+              </div>
+            </article>
+
+            <article class="subject-card" data-name="english literature">
+              <div class="subject-art">&#9997;</div>
+              <div>
+                <h3>English Literature</h3>
+                <p>45% Completed</p>
+                <small>Go to Subject</small>
+              </div>
+            </article>
+          </div>
+        </section>
+      </main>
+    </div>
+
+    <section class="chat-widget" id="chat-widget">
+      <header class="chat-head">
+        <p>Atheneum AI Assistant</p>
+        <button class="icon-btn" id="chat-toggle" aria-label="Minimize chat" type="button">&#9473;</button>
+      </header>
+      <div class="chat-body" id="chat-body">
+        <div class="msg assistant">Hi! How can I help you with your studies today?</div>
+      </div>
+      <form class="chat-form" id="chat-form">
+        <input id="chat-input" type="text" placeholder="Type your question..." aria-label="Type your question" />
+        <button type="submit" aria-label="Send message">&#10148;</button>
+      </form>
+    </section>
+
+    <script src="subject.js"></script>
+  </body>
+</html>

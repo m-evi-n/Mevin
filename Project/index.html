@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Atheneum LMS Dashboard</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="app">
+      <aside class="sidebar">
+        <div class="brand">ATHENEUM</div>
+        <section class="profile-card">
+          <div class="avatar" aria-hidden="true">U</div>
+          <div>
+            <p class="profile-title">Hi User!</p>
+            <p class="profile-subtitle">Academic Excellence</p>
+          </div>
+        </section>
+
+        <nav aria-label="Primary navigation">
+          <ul class="nav-list" id="nav-list">
+            <li><button class="nav-item is-active" type="button">Dashboard</button></li>
+            <li><button class="nav-item" id="pyq-nav-btn" type="button">PYQ</button></li>
+            <li><button class="nav-item" id="flashcard-nav-btn" type="button">Flash card</button></li>
+            <li><button class="nav-item" id="academic-nav-btn" type="button">Subject</button></li>
+            <li><button class="nav-item" id="quiz-nav-btn" type="button">Quiz</button></li>
+            <li><button class="nav-item" id="chatbot-nav-btn" type="button">Chatbot</button></li>
+            <li><button class="nav-item" id="feedback-nav-btn" type="button">Feedback</button></li>
+          </ul>
+        </nav>
+
+        <button class="switch-account" type="button">Switch account</button>
+      </aside>
+
+      <main class="content">
+        <header class="topbar">
+          <p class="topbar-title">AtheneumLMS</p>
+          <div class="topbar-actions">
+            <label class="search" for="search-input">
+              <span aria-hidden="true">&#128269;</span>
+              <input id="search-input" type="text" placeholder="Search resources..." />
+            </label>
+            <button class="icon-btn" aria-label="Notifications" type="button">&#128276;</button>
+            <button class="icon-btn" aria-label="Settings" type="button">&#9881;</button>
+            <button class="icon-btn" aria-label="Profile" type="button">&#128100;</button>
+          </div>
+        </header>
+
+        <section class="hero-row">
+          <div>
+            <h1>Student Dashboard</h1>
+            <p>Track your academic journey and daily goals.</p>
+          </div>
+          <article class="announcement" id="announcement">
+            <div class="announcement-icon" aria-hidden="true">&#128227;</div>
+            <div>
+              <p class="announcement-label">ANNOUNCEMENT</p>
+              <p class="announcement-title">New Quiz Added for Organic Chemistry!</p>
+            </div>
+            <button class="close-btn" id="announcement-close" aria-label="Close announcement" type="button">
+              &#10005;
+            </button>
+          </article>
+        </section>
+
+        <section class="dashboard-grid">
+          <article class="card card-chart">
+            <div class="card-header">
+              <h2>Overall Score Progress</h2>
+              <span class="chip">+12.5 % this week</span>
+            </div>
+            <div class="bar-chart" id="bar-chart" aria-label="Weekly score chart"></div>
+          </article>
+
+          <article class="card card-donut">
+            <h2>Subject-wise Completion</h2>
+            <div class="donut-wrap">
+              <div class="donut" id="donut-chart">
+                <span class="donut-value" id="donut-value">72%</span>
+                <small>TOTAL</small>
+              </div>
+              <ul class="legend" id="subject-legend"></ul>
+            </div>
+          </article>
+
+          <article class="card card-pyq">
+            <div class="card-header">
+              <h2>PYQs to Re-attempt</h2>
+              <button class="text-link" type="button">View All</button>
+            </div>
+            <div class="task-list" id="task-list"></div>
+          </article>
+
+          <article class="card card-side">
+            <section class="mini-card">
+              <h3>Last Viewed Subject</h3>
+              <div class="last-viewed" id="last-viewed"></div>
+            </section>
+            <section class="mini-card">
+              <h3>Recently Opened</h3>
+              <div class="recent-list" id="recent-list"></div>
+            </section>
+          </article>
+        </section>
+      </main>
+    </div>
+
+    <section class="chat-widget" id="chat-widget">
+      <header class="chat-header">
+        <p>Atheneum AI Assistant</p>
+        <button class="icon-btn" id="chat-toggle" aria-label="Minimize chat" type="button">&#9473;</button>
+      </header>
+      <div class="chat-body" id="chat-body">
+        <div class="message assistant">Hi! How can I help you with your studies today?</div>
+      </div>
+      <form class="chat-input-row" id="chat-form">
+        <input id="chat-input" type="text" placeholder="Type your question..." aria-label="Type your question" />
+        <button type="submit" aria-label="Send message">&#10148;</button>
+      </form>
+    </section>
+
+    <script src="script.js"></script>
+  </body>
+</html>

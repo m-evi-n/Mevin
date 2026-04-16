@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Teacher Evaluation & Feedback</title>
+    <link rel="stylesheet" href="feedback.css" />
+  </head>
+  <body>
+    <div class="layout">
+      <aside class="sidebar">
+        <div class="profile">
+          <div class="avatar">U</div>
+          <div>
+            <h2>Hi User!</h2>
+            <p>Academic Atheneum</p>
+          </div>
+        </div>
+
+        <nav aria-label="Primary navigation">
+          <ul class="menu">
+            <li><a class="menu-item" href="index.html">Dashboard</a></li>
+            <li><a class="menu-item" href="pyq.html">PYQ</a></li>
+            <li><a class="menu-item" href="flashcard.html">Flash card</a></li>
+            <li><a class="menu-item" href="subject.html">Subject</a></li>
+            <li><a class="menu-item" href="quiz.html">Quiz</a></li>
+            <li><a class="menu-item" href="chatbot.html">Chatbot</a></li>
+            <li><a class="menu-item active" href="feedback.html">Feedback</a></li>
+          </ul>
+        </nav>
+
+        <div class="sidebar-bottom">
+          <button class="upgrade-btn" type="button">Upgrade to Pro</button>
+          <a class="sub-link" href="#">Help</a>
+          <a class="sub-link" href="#">Logout</a>
+        </div>
+      </aside>
+
+      <main class="main-content">
+        <section class="header-row">
+          <div>
+            <h1>Teacher Evaluation &amp; Feedback</h1>
+            <p>
+              Your feedback helps improve learning quality while keeping your identity hidden
+              if you choose anonymous mode.
+            </p>
+          </div>
+          <div class="alert">
+            <strong>Academic Alert</strong>
+            <span>End-of-term feedback is open for all subjects.</span>
+          </div>
+        </section>
+
+        <section class="content-grid">
+          <article class="form-card">
+            <h3>Submit Feedback</h3>
+
+            <label class="field-label" for="instructor-search">Select Instructor</label>
+            <div class="search-select">
+              <input id="instructor-search" type="text" placeholder="Search by name or subject..." />
+              <ul id="instructor-list" class="instructor-list"></ul>
+            </div>
+
+            <div class="slider-row">
+              <div class="slider-labels">
+                <span>Clarity of Explanation</span>
+                <strong id="clarity-value">8/10</strong>
+              </div>
+              <input id="clarity" type="range" min="1" max="10" value="8" />
+            </div>
+
+            <div class="slider-row">
+              <div class="slider-labels">
+                <span>Responsiveness</span>
+                <strong id="responsive-value">9/10</strong>
+              </div>
+              <input id="responsive" type="range" min="1" max="10" value="9" />
+            </div>
+
+            <div class="slider-row">
+              <div class="slider-labels">
+                <span>Course Material Quality</span>
+                <strong id="material-value">7/10</strong>
+              </div>
+              <input id="material" type="range" min="1" max="10" value="7" />
+            </div>
+
+            <label class="field-label" for="comment">Detailed Comments</label>
+            <textarea
+              id="comment"
+              maxlength="500"
+              placeholder="What did you enjoy? What could be improved?"
+            ></textarea>
+            <p class="counter"><span id="comment-count">0</span>/500 characters</p>
+
+            <div class="footer-row">
+              <label class="toggle-wrap" for="anonymous">
+                <input id="anonymous" type="checkbox" checked />
+                <span class="toggle"></span>
+                <span>
+                  Submit as Anonymous
+                  <small id="identity-status">IDENTITY HIDDEN</small>
+                </span>
+              </label>
+              <button id="submit-btn" class="submit-btn" type="button">Submit Feedback</button>
+            </div>
+          </article>
+
+          <aside class="activity-panel">
+            <h3>Recent Activity</h3>
+            <div class="activity-list">
+              <article class="activity-card">
+                <h4>Dr. Aris Thorne</h4>
+                <p>"Very engaging lectures and practical examples."</p>
+                <small>Submitted anonymously</small>
+              </article>
+              <article class="activity-card">
+                <h4>Prof. Elena Vance</h4>
+                <p>"Appreciated the depth of explanations and class support."</p>
+                <small>Submitted anonymously</small>
+              </article>
+              <article class="activity-card muted">
+                <h4>Marcus Wright</h4>
+                <p>"Great discussion-based classes. Clear expectations."</p>
+                <small>Public submission</small>
+              </article>
+            </div>
+          </aside>
+        </section>
+      </main>
+    </div>
+
+    <script src="feedback.js"></script>
+  </body>
+</html>

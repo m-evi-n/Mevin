@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Atheneum Quiz Dashboard</title>
+    <link rel="stylesheet" href="quiz.css" />
+  </head>
+  <body>
+    <div class="layout">
+      <aside class="sidebar">
+        <div class="user-box">
+          <div class="avatar">A</div>
+          <div>
+            <p class="user-title">Hi User!</p>
+            <p class="user-subtitle">Academic Atheneum</p>
+          </div>
+        </div>
+
+        <nav aria-label="Main navigation">
+          <ul class="menu">
+            <li><a class="menu-item" href="index.html">Dashboard</a></li>
+            <li><a class="menu-item" href="pyq.html">PYQ</a></li>
+            <li><a class="menu-item" href="flashcard.html">Flash card</a></li>
+            <li><a class="menu-item" href="subject.html">Subject</a></li>
+            <li><a class="menu-item active" href="quiz.html">Quiz</a></li>
+            <li><a class="menu-item" href="chatbot.html">Chatbot</a></li>
+            <li><a class="menu-item" href="feedback.html">Feedback</a></li>
+          </ul>
+        </nav>
+
+        <div class="sidebar-bottom">
+          <button class="upgrade-btn" type="button">Upgrade to Pro</button>
+          <a href="#" class="sub-link">Switch account</a>
+          <a href="#" class="sub-link">Logout</a>
+        </div>
+      </aside>
+
+      <main class="content">
+        <header class="topbar">
+          <div class="breadcrumbs">DASHBOARD <span>&gt;</span> QUIZZES</div>
+          <div class="actions">
+            <label class="search" for="search-quizzes">
+              <span>🔎</span>
+              <input id="search-quizzes" type="text" placeholder="Search quizzes..." />
+            </label>
+            <button class="streak-btn" type="button">12 Day Streak</button>
+            <button class="icon-btn" type="button" aria-label="Notifications">🔔</button>
+            <button class="icon-btn" type="button" aria-label="Profile">👤</button>
+          </div>
+        </header>
+
+        <section class="tab-row" aria-label="Quiz sections">
+          <button class="tab is-active" data-tab="catchup" type="button">Quick Catch-up</button>
+          <button class="tab" data-tab="mastery" type="button">Subject Mastery</button>
+        </section>
+
+        <section class="hero-grid" id="hero-grid">
+          <article class="catchup-card">
+            <span class="hint">SUGGESTED FOR YOU</span>
+            <h1>
+              Ready for a 5-minute check-in on <em id="focus-subject">The Krebs Cycle</em>?
+            </h1>
+            <p id="catchup-desc">
+              Yesterday's lecture notes are ready to be tested. Keep your momentum going!
+            </p>
+            <div class="cta-row">
+              <button class="cta-btn solid" id="sprint-btn" type="button">The Sprint</button>
+              <button class="cta-btn ghost" id="recap-btn" type="button">The Recap</button>
+            </div>
+          </article>
+
+          <article class="mastery-card">
+            <div class="ring" id="ring">
+              <span id="ring-value">75%</span>
+              <small>MASTERY</small>
+            </div>
+            <h2 id="ring-subject">Krebs Cycle</h2>
+            <p id="ring-meta">Level: Intermediate · 12/15 Correct</p>
+          </article>
+        </section>
+
+        <section class="subject-wrap">
+          <div class="section-head">
+            <h2>Subject Mastery</h2>
+            <div class="filters">
+              <button class="filter is-active" data-status="unfinished" type="button">Unfinished</button>
+              <button class="filter" data-status="all" type="button">All Subjects</button>
+              <select id="difficulty-filter" aria-label="Difficulty filter">
+                <option value="hard">Hard</option>
+                <option value="medium">Medium</option>
+                <option value="all">All</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="cards" id="subject-cards"></div>
+        </section>
+      </main>
+    </div>
+
+    <script src="quiz.js"></script>
+  </body>
+</html>

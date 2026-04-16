@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Smart Revision & Flashcards</title>
+    <link rel="stylesheet" href="flashcard.css" />
+  </head>
+  <body>
+    <div class="layout">
+      <aside class="sidebar">
+        <p class="brand">ACADEMIC ATHENEUM</p>
+        <h2>Hi User!</h2>
+        <ul class="side-menu">
+          <li><button class="side-item" id="dashboard-nav-btn" type="button">Dashboard</button></li>
+          <li><button class="side-item" id="pyq-nav-btn" type="button">PYQ</button></li>
+          <li><button class="side-item is-active" type="button">Flash card</button></li>
+          <li><button class="side-item" id="subject-nav-btn" type="button">Subject</button></li>
+          <li><button class="side-item" id="quiz-nav-btn" type="button">Quiz</button></li>
+          <li><button class="side-item" id="chatbot-nav-btn" type="button">Chatbot</button></li>
+          <li><button class="side-item" id="feedback-nav-btn" type="button">Feedback</button></li>
+        </ul>
+
+        <button class="upgrade-btn" type="button">Upgrade to Pro</button>
+        <div class="sidebar-footer">
+          <button class="text-action" type="button">Switch account</button>
+          <button class="text-action danger" type="button">Logout</button>
+        </div>
+      </aside>
+
+      <main class="main-content">
+        <header class="topbar">
+          <div>
+            <h1>Smart Revision & Flashcards</h1>
+            <p>Master your curriculum with precision-engineered memory tools and AI-generated insights.</p>
+          </div>
+          <section class="stats">
+            <div class="stat-card">
+              <small>CURRENT STREAK</small>
+              <strong id="streak-value">12</strong>
+              <span>Days</span>
+            </div>
+            <div class="stat-card">
+              <small>POINTS MEMORIZED</small>
+              <strong id="points-value">4,850</strong>
+              <span>Total</span>
+            </div>
+          </section>
+        </header>
+
+        <section class="content-grid">
+          <div class="left-column">
+            <article class="panel">
+              <h3>Key Takeaways: Quantum Mechanics</h3>
+              <ul id="takeaway-list"></ul>
+              <button class="cta-btn" type="button">Convert to Flashcards</button>
+            </article>
+
+            <article class="panel chapter-panel">
+              <h3>Chapter-Wise Points</h3>
+              <div id="chapter-list"></div>
+            </article>
+          </div>
+
+          <div class="right-column">
+            <div class="section-title-row">
+              <h3>Active Flashcard Decks</h3>
+            </div>
+            <div class="deck-grid" id="deck-grid"></div>
+          </div>
+        </section>
+
+        <section class="focus-banner">
+          <div>
+            <h3>Deep Focus Mode</h3>
+            <p>Activate deep focus to mute distractions and optimize your memorization flow.</p>
+          </div>
+          <button class="focus-btn" type="button">Start Session</button>
+        </section>
+      </main>
+    </div>
+
+    <script src="flashcard.js"></script>
+  </body>
+</html>

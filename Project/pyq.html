@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Practice & Previous Year Questions</title>
+    <link rel="stylesheet" href="pyq.css" />
+  </head>
+  <body>
+    <div class="layout">
+      <aside class="sidebar">
+        <div class="user-info">
+          <h2>Hi User!</h2>
+          <p>Academic Atheneum</p>
+        </div>
+
+        <nav aria-label="Main navigation">
+          <ul class="menu">
+            <li><a class="menu-item" href="index.html">Dashboard</a></li>
+            <li><a class="menu-item active" href="pyq.html">PYQ</a></li>
+            <li><a class="menu-item" href="flashcard.html">Flash card</a></li>
+            <li><a class="menu-item" href="subject.html">Subject</a></li>
+            <li><a class="menu-item" href="quiz.html">Quiz</a></li>
+            <li><a class="menu-item" href="chatbot.html">Chatbot</a></li>
+            <li><a class="menu-item" href="feedback.html">Feedback</a></li>
+          </ul>
+        </nav>
+
+        <div class="sidebar-bottom">
+          <button class="upgrade-btn">Upgrade to Pro</button>
+          <a class="sub-link" href="#">Help</a>
+          <a class="sub-link" href="#">Logout</a>
+        </div>
+      </aside>
+
+      <main class="main pyq-page">
+        <header class="top-row">
+          <div>
+            <h1>Practice & Previous Year Questions</h1>
+            <p>Master your exams with focused past-year analysis.</p>
+          </div>
+          <div class="notice" id="notice">
+            <div class="notice-icon"></div>
+            <div>
+              <h4>New PYQs from 2025 added!</h4>
+              <small>Check out the latest exam patterns.</small>
+            </div>
+            <button class="close-btn" id="close-notice" aria-label="Close">&#10005;</button>
+          </div>
+        </header>
+
+        <section class="hero-grid">
+          <article class="recommendation-card">
+            <span class="label">AI RECOMMENDATION</span>
+            <h2>Quiz Based on Last Viewed Portions</h2>
+            <p>
+              Ready to test yourself? We've generated a quiz based on the notes and
+              subjects you just studied.
+            </p>
+            <button class="cta-btn">Start Smart Quiz</button>
+            <div class="image-placeholder" aria-hidden="true"></div>
+          </article>
+
+          <article class="accuracy-card">
+            <div class="accuracy-head">
+              <h3>Daily Accuracy</h3>
+              <span>+12% vs last week</span>
+            </div>
+            <div class="accuracy-bars" id="accuracy-bars"></div>
+            <p>
+              You've solved 24 questions today. Your best performance was in
+              <strong>Organic Chemistry</strong>.
+            </p>
+          </article>
+        </section>
+
+        <section class="subject-section">
+          <div class="section-head">
+            <h2>Subject-Wise Quizzes</h2>
+            <a href="#">View all</a>
+          </div>
+          <div class="subject-grid" id="subject-grid"></div>
+        </section>
+
+        <section class="repository-card">
+          <div class="section-head">
+            <h2>PYQ Repository</h2>
+            <div class="table-tools">
+              <button class="ghost-btn">Filter</button>
+              <button class="ghost-btn" id="sort-btn">Sort</button>
+            </div>
+          </div>
+          <div class="table-wrap">
+            <table>
+              <thead>
+                <tr>
+                  <th>YEAR</th>
+                  <th>SUBJECT</th>
+                  <th>DIFFICULTY</th>
+                  <th>STATUS</th>
+                  <th>ACTION</th>
+                </tr>
+              </thead>
+              <tbody id="pyq-table-body"></tbody>
+            </table>
+          </div>
+        </section>
+      </main>
+    </div>
+
+    <script src="pyq.js"></script>
+  </body>
+</html>
